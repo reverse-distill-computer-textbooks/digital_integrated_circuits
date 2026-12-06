@@ -1,0 +1,46 @@
+[
+  {
+    "title": "1. Introduction",
+    "file": "chapters/01-introduction.md"
+  },
+  {
+    "title": "2. The Devices",
+    "file": "chapters/02-devices.md"
+  },
+  {
+    "title": "3. The Inverter",
+    "file": "chapters/03-inverter.md"
+  },
+  {
+    "title": "4. Designing Combinational Logic Gates in CMOS",
+    "file": "chapters/04-combinational.md"
+  },
+  {
+    "title": "5. Very High Performance Digital Circuits",
+    "file": "chapters/05-high-performance.md"
+  },
+  {
+    "title": "6. Designing Sequential Logic Circuits",
+    "file": "chapters/06-sequential.md"
+  },
+  {
+    "title": "7. Designing Arithmetic Building Blocks",
+    "file": "chapters/07-arithmetic.md"
+  },
+  {
+    "title": "8. Coping with Interconnect",
+    "file": "chapters/08-interconnect.md"
+  },
+  {
+    "title": "9. Timing Issues in Digital Circuits",
+    "file": "chapters/09-timing.md"
+  },
+  {
+    "title": "10. Designing Memory and Array Structures",
+    "file": "chapters/10-memory.md"
+  },
+  {
+    "title": "11. Design Methodologies",
+    "file": "chapters/11-methodology.md"
+  }
+]
